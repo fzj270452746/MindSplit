@@ -1,0 +1,6 @@
+framework module Pods_MindSplit {
+  umbrella header "Pods-MindSplit-umbrella.h"
+
+  export *
+  module * { export * }
+}

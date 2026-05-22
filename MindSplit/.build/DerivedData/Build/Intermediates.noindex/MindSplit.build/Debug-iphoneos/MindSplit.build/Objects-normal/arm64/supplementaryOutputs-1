@@ -1,0 +1,23 @@
+{
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Glyph/AureoleButton.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.dia",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.swiftdeps"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Glyph/PrismOverlay.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.dia",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.swiftdeps"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Kernel/Aegis.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.dia",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.swiftdeps"
+  }
+}

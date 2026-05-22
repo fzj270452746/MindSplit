@@ -1,0 +1,229 @@
+{
+  "" : {
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/MindSplit-primary.dia",
+    "emit-module-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/MindSplit-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/MindSplit-primary-emit-module.dia",
+    "pch" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/MindSplit-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/MindSplit-primary.swiftdeps"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/AppDelegate.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AppDelegate.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AppDelegate.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AppDelegate.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AppDelegate.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AppDelegate.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AppDelegate.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AppDelegate.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AppDelegate~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Glyph/AureoleButton.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/AureoleButton~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Glyph/CoinBadge.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/CoinBadge.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/CoinBadge.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/CoinBadge.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/CoinBadge.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/CoinBadge.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/CoinBadge.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/CoinBadge.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/CoinBadge~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Glyph/PrismOverlay.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PrismOverlay~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Kernel/Aegis.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Aegis~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Kernel/Chrono.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Chrono.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Chrono.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Chrono.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Chrono.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Chrono.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Chrono.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Chrono.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Chrono~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Kernel/Cipher.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Cipher.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Cipher.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Cipher.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Cipher.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Cipher.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Cipher.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Cipher.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Cipher~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Kernel/Maelstrom.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Maelstrom.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Maelstrom.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Maelstrom.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Maelstrom.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Maelstrom.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Maelstrom.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Maelstrom.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Maelstrom~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Kernel/Nexus.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Nexus.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Nexus.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Nexus.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Nexus.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Nexus.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Nexus.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Nexus.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Nexus~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Kernel/Phantom.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Phantom.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Phantom.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Phantom.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Phantom.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Phantom.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Phantom.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Phantom.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Phantom~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Kernel/Wallet.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Wallet.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Wallet.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Wallet.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Wallet.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Wallet.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Wallet.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Wallet.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Wallet~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Pigment/Pigment.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Pigment.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Pigment.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Pigment.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Pigment.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Pigment.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Pigment.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Pigment.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Pigment~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Portal.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Portal.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Portal.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Portal.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Portal.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Portal.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Portal.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Portal.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Portal~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/SceneDelegate.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SceneDelegate.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SceneDelegate.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SceneDelegate.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SceneDelegate.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SceneDelegate.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SceneDelegate.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SceneDelegate.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SceneDelegate~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Schema/Schema.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Schema.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Schema.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Schema.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Schema.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Schema.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Schema.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Schema.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Schema~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Spindle/Spindle.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Spindle.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Spindle.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Spindle.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Spindle.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Spindle.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Spindle.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Spindle.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/Spindle~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Surface/BoutSurface.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/BoutSurface.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/BoutSurface.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/BoutSurface.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/BoutSurface.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/BoutSurface.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/BoutSurface.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/BoutSurface.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/BoutSurface~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Surface/PreambleSurface.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PreambleSurface.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PreambleSurface.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PreambleSurface.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PreambleSurface.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PreambleSurface.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PreambleSurface.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PreambleSurface.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/PreambleSurface~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Surface/SkinShopSurface.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SkinShopSurface.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SkinShopSurface.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SkinShopSurface.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SkinShopSurface.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SkinShopSurface.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SkinShopSurface.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SkinShopSurface.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/SkinShopSurface~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Surface/TerminusSurface.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/TerminusSurface.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/TerminusSurface.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/TerminusSurface.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/TerminusSurface.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/TerminusSurface.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/TerminusSurface.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/TerminusSurface.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/TerminusSurface~partial.swiftmodule"
+  },
+  "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/MindSplit/Surface/VestibuleSurface.swift" : {
+    "const-values" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/VestibuleSurface.swiftconstvalues",
+    "dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/VestibuleSurface.d",
+    "diagnostics" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/VestibuleSurface.dia",
+    "index-unit-output-path" : "/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/VestibuleSurface.o",
+    "llvm-bc" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/VestibuleSurface.bc",
+    "object" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/VestibuleSurface.o",
+    "swift-dependencies" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/VestibuleSurface.swiftdeps",
+    "swiftmodule" : "/Users/hades/Desktop/Code/26/05/0521-Crown/2/MindSplit/.build/DerivedData/Build/Intermediates.noindex/MindSplit.build/Debug-iphoneos/MindSplit.build/Objects-normal/arm64/VestibuleSurface~partial.swiftmodule"
+  }
+}

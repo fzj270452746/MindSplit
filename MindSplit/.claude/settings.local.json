@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild -project \"MindSplit.xcodeproj\" -scheme \"MindSplit\" -destination 'platform=iOS Simulator,name=iPhone 15' build)",
+      "Bash(xcode-select -p)",
+      "Bash(mdfind \"kMDItemCFBundleIdentifier == 'com.apple.dt.Xcode'\")",
+      "Bash(/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project \"MindSplit.xcodeproj\" -scheme \"MindSplit\" -destination 'platform=iOS Simulator,name=iPhone 15' build)",
+      "Bash(/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project \"MindSplit.xcodeproj\" -scheme \"MindSplit\" -destination 'platform=iOS Simulator,name=iPhone 17' build)"
+    ]
+  }
+}

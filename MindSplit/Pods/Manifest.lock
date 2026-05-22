@@ -1,0 +1,26 @@
+PODS:
+  - AppsFlyerFramework (6.17.9):
+    - AppsFlyerFramework/Main (= 6.17.9)
+  - AppsFlyerFramework/Main (6.17.9)
+  - Hero (1.6.4)
+  - ShimmerSwift (2.1.1)
+
+DEPENDENCIES:
+  - AppsFlyerFramework
+  - Hero
+  - ShimmerSwift
+
+SPEC REPOS:
+  trunk:
+    - AppsFlyerFramework
+    - Hero
+    - ShimmerSwift
+
+SPEC CHECKSUMS:
+  AppsFlyerFramework: 4f9a8237d40e9093941aef760cd77d606238aedd
+  Hero: 473a0143017e1371d050fcbedb67d317925097f2
+  ShimmerSwift: f7ed2daf9c246de8299dfd9e12c6ab465cba9842
+
+PODFILE CHECKSUM: 6346ccb62c622edf9916f841f5b811aa932139e5
+
+COCOAPODS: 1.16.2
